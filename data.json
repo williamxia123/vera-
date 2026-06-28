@@ -1,0 +1,146 @@
+﻿{
+  "products": [
+    {
+      "id": "p1",
+      "name": "经典芭蕾蓬蓬裙",
+      "price": 299,
+      "originalPrice": 399,
+      "images": ["https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600"],
+      "category": "芭蕾舞裙",
+      "categoryId": 1,
+      "gender": "female",
+      "subCategoryId": 3,
+      "tags": ["新品", "热销"],
+      "sales": 1256,
+      "rating": 4.9,
+      "description": "优雅舒适的经典芭蕾蓬蓬裙，适合舞台表演和日常练习。",
+      "specs": ["S码 粉色", "M码 粉色", "L码 粉色"],
+      "materials": "高弹性涤纶面料",
+      "status": 1,
+      "createdAt": "2024-06-20T10:00:00.000Z"
+    },
+    {
+      "id": "p2",
+      "name": "拉丁舞连衣裙",
+      "price": 459,
+      "originalPrice": 599,
+      "images": ["https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?w=600"],
+      "category": "拉丁舞服",
+      "categoryId": 2,
+      "gender": "female",
+      "subCategoryId": 7,
+      "tags": ["热销"],
+      "sales": 1893,
+      "rating": 4.8,
+      "description": "修身剪裁，亮片设计，适合拉丁舞比赛和演出。",
+      "specs": ["S码 红色", "M码 红色", "L码 红色"],
+      "materials": "亮片面料 + 弹性内衬",
+      "status": 1,
+      "createdAt": "2024-06-18T10:00:00.000Z"
+    },
+    {
+      "id": "p3",
+      "name": "现代舞飘逸长裙",
+      "price": 389,
+      "originalPrice": 489,
+      "images": ["https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600"],
+      "category": "现代舞服",
+      "categoryId": 3,
+      "gender": "female",
+      "subCategoryId": 5,
+      "tags": ["新品"],
+      "sales": 1024,
+      "rating": 4.7,
+      "description": "飘逸面料，柔美剪裁，适合现代舞表演。",
+      "specs": ["均码 白色", "均码 黑色"],
+      "materials": "雪纺面料",
+      "status": 1,
+      "createdAt": "2024-06-15T10:00:00.000Z"
+    },
+    {
+      "id": "p4",
+      "name": "男士拉丁舞上衣",
+      "price": 259,
+      "originalPrice": 359,
+      "images": ["https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600"],
+      "category": "拉丁舞服",
+      "categoryId": 2,
+      "gender": "male",
+      "subCategoryId": 2,
+      "tags": ["热销"],
+      "sales": 892,
+      "rating": 4.8,
+      "description": "修身版型，透气舒适，专业拉丁舞上衣。",
+      "specs": ["M码 黑色", "L码 黑色", "XL码 黑色"],
+      "materials": "高弹力冰丝面料",
+      "status": 1,
+      "createdAt": "2024-06-12T10:00:00.000Z"
+    },
+    {
+      "id": "p5",
+      "name": "男士摩登舞裤",
+      "price": 329,
+      "originalPrice": 429,
+      "images": ["https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600"],
+      "category": "现代舞服",
+      "categoryId": 3,
+      "gender": "male",
+      "subCategoryId": 4,
+      "tags": ["新品"],
+      "sales": 567,
+      "rating": 4.7,
+      "description": "垂感面料，修身版型，摩登舞必备。",
+      "specs": ["M码 黑色", "L码 黑色", "XL码 黑色"],
+      "materials": "混纺西装面料",
+      "status": 1,
+      "createdAt": "2024-06-10T10:00:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "o1",
+      "orderNo": "ORD20240628001",
+      "userId": "user001",
+      "userName": "张小美",
+      "userPhone": "13812348888",
+      "userAddress": "上海市浦东新区陆家嘴街道100号",
+      "products": [{"name": "经典芭蕾蓬蓬裙", "price": 299, "quantity": 1}],
+      "totalPrice": 299,
+      "freight": 0,
+      "status": 2,
+      "remark": "",
+      "createdAt": "2024-06-27T14:30:00.000Z"
+    }
+  ],
+  "users": [],
+  "messages": [
+    {
+      "id": "m1",
+      "userId": "user001",
+      "userName": "张小美",
+      "content": "请问这款芭蕾裙有粉色以外的颜色吗？",
+      "type": 1,
+      "isRead": 0,
+      "reply": "",
+      "createdAt": "2024-06-28T08:00:00.000Z"
+    },
+    {
+      "id": "m2",
+      "userId": "user002",
+      "userName": "李小红",
+      "content": "下单后多久能发货？",
+      "type": 1,
+      "isRead": 1,
+      "reply": "您好，一般24小时内发货，感谢您的支持！",
+      "createdAt": "2024-06-27T16:30:00.000Z"
+    }
+  ],
+  "banners": [
+    {
+      "id": "b1",
+      "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800",
+      "link": "/pages/detail/detail?id=p1",
+      "status": 1
+    }
+  ]
+}

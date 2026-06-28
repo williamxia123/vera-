@@ -1,0 +1,17 @@
+{
+  "$schema": "npx:railway-schema",
+  "build": {
+    "builder": "NIXPACKS",
+    "nixpacksPlan": {
+      "languages": {
+        "node": {
+          "version": "18"
+        }
+      }
+    }
+  },
+  "deploy": {
+    "startCommand": "node server.js",
+    "healthCheckPath": "/"
+  }
+}
